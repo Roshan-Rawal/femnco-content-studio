@@ -119,7 +119,7 @@
       <p class="hint" style="margin-top:4px">Please don't share client drawings, prices or anything under NDA.</p>`;
   }
 
-  function renderAll() { renderPlan(); renderIdeas(0); }
+  function renderAll() { renderPlan(); }
 
   // Tabs
   document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
@@ -133,7 +133,6 @@
     await loadScript('data/manifest.js');
     const ids = window.STUDIO_MANIFEST || [];
     for (const id of ids) await loadScript(`data/months/${id}.js`);
-    await loadScript('data/weekly-ideas.js');
     MONTHS = ids.map(id => (window.STUDIO_MONTHS || {})[id]).filter(Boolean);
     if (!MONTHS.length) { $('#plan').innerHTML = '<p class="sub">Content is on its way.</p>'; return; }
     MONTHS.forEach(m => m.posts.forEach(p => POSTS[p.id] = p));

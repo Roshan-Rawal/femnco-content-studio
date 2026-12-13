@@ -250,7 +250,7 @@ for m in (nov, dec, jan): m['plan_pdf'] = f"assets/{m['id']}/FEMNCO_{m['label'].
 (ROOT / 'data/months/2026-12.js').write_text(js('window.STUDIO_MONTHS', '2026-12', dec, '// December 2026: remaining posts and FEMNCO Insights Edition 2.'))
 (ROOT / 'data/months/2027-01.js').write_text(js('window.STUDIO_MONTHS', '2027-01', jan, '// January 2027: posts and FEMNCO Insights Edition 3.'))
 (ROOT / 'data/manifest.js').write_text('// List of months shown in the studio, oldest first. Add each new month here.\nwindow.STUDIO_MANIFEST = ["2026-11", "2026-12", "2027-01"];\n')
-(ROOT / 'data/weekly-ideas.js').write_text('// Weekly ideas. A new week is added at the TOP of this list every Friday.\nwindow.WEEKLY_IDEAS = ' + json.dumps(ideas, ensure_ascii=False, indent=2) + ';\n')
+if False: (ROOT / 'data/weekly-ideas.js').write_text('// Weekly ideas. A new week is added at the TOP of this list every Friday.\nwindow.WEEKLY_IDEAS = ' + json.dumps(ideas, ensure_ascii=False, indent=2) + ';\n')
 json.dump({'nov': nov, 'dec': dec, 'jan': jan}, open(ROOT / 'build/months.json', 'w'), ensure_ascii=False)
 if False: (ROOT / 'data/reports.js').write_text('// Monthly performance reports, newest first. A new report is added at the end of each month.\nwindow.STUDIO_REPORTS = ' + json.dumps(reports, ensure_ascii=False, indent=2) + ';\n')
 print('ok')
