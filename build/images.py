@@ -183,3 +183,20 @@ if __name__ == '__main__':
         web(path)
     if not only or any('five' in o for o in only):
         to_pdf(car, J01/'posts/FEMNCO_Jan_Five_Numbers_Carousel.pdf')
+
+def video_cover(path, pill, footer, title, line, panel_title, dots, tsize=64):
+    yl2 = ''.join(f"<div style='position:absolute;left:{20+k*130}px;top:476px;text-align:center;width:120px'><div style='width:26px;height:26px;border-radius:50%;background:{RED};margin:0 auto 10px;box-shadow:0 0 0 8px rgba(232,32,74,.25)'></div><div style='font-size:19px;font-weight:700'>{t}</div></div>" for k, t in enumerate(dots))
+    panel = f"""<div class='panel'><div style='padding:44px 40px 0;font-size:27px;font-weight:700'>{panel_title}</div>
+      <div style='position:absolute;left:207px;top:150px;width:150px;height:150px;border-radius:50%;background:{RED};display:flex;align-items:center;justify-content:center'>
+        <div style='width:0;height:0;border-top:34px solid transparent;border-bottom:34px solid transparent;border-left:56px solid #fff;margin-left:12px'></div></div>
+      <div style='position:absolute;left:40px;right:40px;top:420px;height:14px;border-radius:7px;background:linear-gradient(90deg,#F4C25B,{RED})'></div>{yl2}
+      <div style='position:absolute;left:40px;bottom:46px;font-size:20px;font-weight:700;letter-spacing:3px;color:#B9C0DD'>{pill}</div></div>"""
+    post(path, pill, footer, head(title, '', 300, tsize, 560)
+         + f"<div style='position:absolute;left:72px;top:640px;width:150px;height:12px;background:{RED};border-radius:6px'></div>"
+         + f"<div class='box' style='position:absolute;left:72px;top:710px;width:556px'><div style='font-size:28px;font-weight:700;line-height:1.45'>{line}</div></div>" + panel)
+
+N11 = ROOT / 'assets/2026-11'
+video_cover(N11/'posts/nov-17-company-video.png', 'VIDEO · 75 SECONDS', 'FEMNCO ENGINEERING PVT. LTD.', 'One partner, for the life of your plant.',
+            'Optimise, upgrade and keep steel plants running, for over 18 years.', 'Who we are', ['Optimise', 'Engineer', 'Execute', 'Support'])
+video_cover(D12/'posts/dec-10-hidden-capacity-video.png', 'VIDEO · 60 SECONDS', 'FEMNCO ENGINEERING · PLANT OPTIMISATION', 'Find the capacity you already own.',
+            'Every running plant has one step that sets the pace for the whole line.', 'Hidden capacity', ['Measure', 'Find', 'Plan', 'Fix'])

@@ -37,7 +37,7 @@
     const posted = store.get('fm-posted') || {};
     el.innerHTML = monthPicker() + `<h2>${esc(m.label)}</h2>
       <p class="sub">${m.posts.length} posts${nl ? ' + 1 newsletter' : ''}${m.theme ? ' · Theme: ' + esc(m.theme) : ''}</p>
-      <div class="intro">${esc(m.note || '')}${m.plan_pdf ? ` <a class="btn ghost sm" href="${m.plan_pdf}" download>Download this month's plan (PDF)</a>` : ''}</div>` +
+      <div class="intro">${esc(m.note || '')}</div>` +
       m.posts.map(p => {
         POSTS[p.id] = p;
         const imgs = p.images.length > 1
@@ -58,7 +58,7 @@
       }).join('') +
       (nl ? `<h2 style="margin-top:34px">Newsletter</h2><p class="sub">${esc(nl.name)} · ${esc(nl.edition)} · ${esc(nl.where || 'LinkedIn newsletter and email, same edition')}</p>
         <div class="card post" id="newsletter">
-          <div class="media"><img src="${nl.coverWeb || nl.cover}" alt=""><div class="actions"><a class="btn ghost" href="${nl.cover}" download>Download cover image</a>${nl.logo ? `<a class="btn ghost" href="${nl.logo}" download>Download newsletter logo</a>` : ''}</div></div>
+          <div class="media"><img src="${nl.coverWeb || nl.cover}" alt=""><div class="actions"><a class="btn ghost" href="${nl.cover}" download>Download cover image</a>${nl.logo ? `<a class="btn ghost" href="${nl.logo}" download>Download newsletter logo</a>` : ''}${(nl.extra || []).map(x => `<a class="btn ghost" href="${x.url}" download>${esc(x.label)}</a>`).join('')}</div></div>
           <div class="body">
             <div class="meta"><span class="date">${fmtDate(nl.date)}</span><span class="chip n">${esc(nl.time)}</span><span class="chip">Newsletter</span></div>
             <h3>${esc(nl.title)}</h3>
@@ -67,7 +67,8 @@
             ${nl.reshare ? `<div class="check grey"><b>Reshare from your profile</b> with this line:<br><span style="white-space:pre-wrap">${esc(nl.reshare)}</span><br><button class="btn ghost sm" style="margin:8px 0 0" id="nl-reshare">Copy reshare line</button></div>` : ''}
             <div class="check"><b>Email version</b><br>Subject: ${esc(nl.email.subject)}<br>Preview line: ${esc(nl.email.preview)}</div>
             ${nl.sources ? `<div class="check grey">Sources: ${nl.sources.map(x => `<a href="${x.url}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ')}</div>` : ''}
-          </div></div>` : '');
+          </div></div>` : '') +
+      (m.plan_pdf ? `<div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 24px;margin-top:24px"><div><h3 style="margin:0 0 4px">The whole of ${esc(m.label)} in one PDF</h3><div style="color:var(--muted);font-size:14px">Every post with its caption and image, the video scripts, the carousel slides and the newsletter.</div></div><a class="btn" href="${m.plan_pdf}" download>Download full plan (PDF)</a></div>` : '');
     bindPicker(el);
     el.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => copy(POSTS[b.dataset.copy].caption));
     if (nl) $('#nl-copy', el).onclick = () => copy(nl.body);
@@ -102,28 +103,6 @@
     el.querySelectorAll('[data-ie]').forEach(b => b.onclick = () => { const c = $('#idea-' + b.dataset.ie); c.classList.toggle('open'); b.textContent = c.classList.contains('open') ? 'Collapse' : 'Show full caption'; });
   }
 
-  // ---------- Performance ----------
-  const fmt = n => n == null ? '–' : Number(n).toLocaleString('en-IN');
-  function renderReport(idx = 0) {
-    const R = window.STUDIO_REPORTS || [], el = $('#report');
-    if (!R.length) { el.innerHTML = '<h2>Performance</h2><p class="sub">The first monthly report appears here at the end of the month.</p>'; return; }
-    const r = R[idx];
-    el.innerHTML = `<h2>Performance</h2><p class="sub">A report at the end of every month: what worked, what didn't, what we change, and how the audience is growing.</p>
-      ${R.length > 1 ? `<div class="weeksel">${R.map((x, i) => `<button data-r="${i}" class="${i === idx ? 'on' : ''}">${esc(x.label)}</button>`).join('')}</div>` : ''}
-      <div class="intro"><b>${esc(r.label)}</b> · measured ${esc(r.measured)}<br>${esc(r.headline)}</div>
-      <div class="stats">${r.followers.map(f => `<div class="card stat"><div class="l">${esc(f.name)}</div><div class="n">${fmt(f.now)} <span style="font-size:15px;color:var(--muted);font-weight:600">followers</span></div><div class="d">${f.change == null ? esc(f.note) : (f.change >= 0 ? '+' : '') + fmt(f.change) + ' this month'}</div></div>`).join('')}</div>
-      <div class="card"><div class="tblwrap"><table class="tbl"><tr><th>Date</th><th>Post</th><th>Where</th><th>Type</th><th style="text-align:right">Impressions</th><th style="text-align:right">Reactions</th><th style="text-align:right">Comments</th></tr>
-        ${r.posts.map(p => `<tr class="${p.best ? 'best' : p.worst ? 'worst' : ''}"><td>${esc(p.date)}</td><td>${esc(p.title)}${p.note ? `<div style="font-size:12px;color:var(--muted)">${esc(p.note)}</div>` : ''}</td><td>${esc(p.where)}</td><td>${esc(p.type)}</td><td class="num">${fmt(p.impressions)}</td><td class="num">${fmt(p.reactions)}</td><td class="num">${fmt(p.comments)}</td></tr>`).join('')}
-      </table><div class="legend">Green edge: best performers · Red edge: weakest · – means not recorded</div></div></div>
-      <div class="cols">
-        <div class="card"><h3>What worked</h3><ul>${r.worked.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
-        <div class="card"><h3>What didn't</h3><ul>${r.didnt.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
-        <div class="card"><h3>What we're changing</h3><ul>${r.changes.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
-      </div>
-      ${r.next ? `<div class="check grey" style="margin-top:20px">Next: ${esc(r.next)}</div>` : ''}`;
-    el.querySelectorAll('[data-r]').forEach(b => b.onclick = () => renderReport(+b.dataset.r));
-  }
-
   // ---------- Share with Roshan ----------
   function renderInbox() {
     const el = $('#inbox'), cfg = window.STUDIO_CONFIG || {};
@@ -140,7 +119,7 @@
       <p class="hint" style="margin-top:4px">Please don't share client drawings, prices or anything under NDA.</p>`;
   }
 
-  function renderAll() { renderPlan(); renderIdeas(0); renderReport(0); }
+  function renderAll() { renderPlan(); renderIdeas(0); }
 
   // Tabs
   document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
@@ -155,7 +134,6 @@
     const ids = window.STUDIO_MANIFEST || [];
     for (const id of ids) await loadScript(`data/months/${id}.js`);
     await loadScript('data/weekly-ideas.js');
-    await loadScript('data/reports.js');
     MONTHS = ids.map(id => (window.STUDIO_MONTHS || {})[id]).filter(Boolean);
     if (!MONTHS.length) { $('#plan').innerHTML = '<p class="sub">Content is on its way.</p>'; return; }
     MONTHS.forEach(m => m.posts.forEach(p => POSTS[p.id] = p));

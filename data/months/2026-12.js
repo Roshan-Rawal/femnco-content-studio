@@ -4,8 +4,82 @@ window.STUDIO_MONTHS["2026-12"] = {
   "id": "2026-12",
   "label": "December 2026",
   "theme": "Closing the year",
-  "note": "Posts 1 to 3 (1, 3 and 10 Dec) are already live; see Performance for how they did. Below are the remaining posts, rewritten for your profile after this month's review: short, number-led openings, one clear point, and a question at the end. Everything now goes out from your profile, and the FEMNCO page reshares it.",
+  "note": "Eight posts and Edition 2 of FEMNCO Insights. Posts 1 to 3 are already live. The rest were rewritten after reviewing November: short, number-led openings, one clear point and a question at the end. Everything now goes out from your profile, and the FEMNCO page reshares it.",
   "posts": [
+    {
+      "id": "dec-01",
+      "date": "2026-12-01",
+      "time": "10:30 am IST",
+      "where": "From Hardik's profile",
+      "pillar": "Industry news",
+      "format": "Image post",
+      "title": "At 92% utilisation, every maintenance hour counts",
+      "images": [
+        "assets/2026-12/posts/dec-01-92pct.png"
+      ],
+      "checks": [],
+      "caption": "92%.\n\nThat was the capacity utilisation at JSW Steel's Indian mills in October, with crude steel output up 19% year on year, according to the company's latest filing.\n\nIt is a strong number, and a sign of how hard Indian plants are running. It also raises a question every plant head knows well: when the plant never slows down, when does maintenance happen?\n\nAt high utilisation, the maintenance window is the first thing to shrink. The plants that hold their output across a full year usually do three things well:\n1. Plan maintenance from condition data, not from the calendar or the last breakdown.\n2. Keep critical spares on site, so a failure costs hours, not days.\n3. Choose short, well-prepared stoppages over long reactive ones.\n\nRunning hard is good news only if maintenance keeps pace.\n\nHow does your plant protect its maintenance time when demand is strong?\n\nSource: JSW Steel regulatory filing, via SteelOrbis (11 Nov 2026).\n#SteelIndustry #IndianSteel #MRO #PlantMaintenance #SteelPlant"
+    },
+    {
+      "id": "dec-03",
+      "date": "2026-12-03",
+      "time": "10:30 am IST",
+      "where": "From Hardik's profile",
+      "pillar": "Thought leadership",
+      "format": "Image post",
+      "title": "Build next year's maintenance budget from the failure log",
+      "images": [
+        "assets/2026-12/posts/dec-03-budget.png"
+      ],
+      "checks": [],
+      "caption": "Most maintenance budgets are last year's number plus a percentage. There is a better way to build next year's.\n\nStart with this year's breakdown log. It already tells you where the money should go:\n1. Which failures cost the most hours of downtime?\n2. Which spares had to be rushed in, at premium prices and freight?\n3. Which jobs were repeated two or three times in the year?\n4. Which equipment ran past its planned overhaul?\n\nWhen the budget is built around real failure causes, money moves from emergency buying to planned work. Planned work is cheaper, safer and easier to schedule around production.\n\nAs plants close the year and set their 2027 budgets, this one exercise is worth a day of the maintenance team's time.\n\nHow does your plant build its maintenance budget: from history, from targets, or from the failure log?\n#MaintenanceBudget #MRO #SteelPlant #PlantMaintenance #SteelIndustry"
+    },
+    {
+      "id": "dec-10",
+      "date": "2026-12-10",
+      "time": "10:30 am IST",
+      "where": "From Hardik's profile",
+      "pillar": "Service spotlight",
+      "format": "Video (60 s)",
+      "title": "Video: finding hidden capacity in a running plant",
+      "images": [
+        "assets/2026-12/posts/dec-10-hidden-capacity-video.png"
+      ],
+      "checks": [],
+      "script": [
+        [
+          "0–8s",
+          "A busy steel melt shop and rolling mill in motion",
+          "Every steel plant has a step that sets the pace for the whole line."
+        ],
+        [
+          "8–18s",
+          "Material waiting: billets queued before a furnace, a ladle on hold",
+          "Usually it is not the machine everyone suspects."
+        ],
+        [
+          "18–30s",
+          "Engineers recording stops, timing cycles, reviewing data on a tablet",
+          "A FEMNCO optimisation audit measures every stop and every wait, shift by shift."
+        ],
+        [
+          "30–42s",
+          "Animated line diagram, one step highlighted in red",
+          "The data shows where the line really waits, and what it costs."
+        ],
+        [
+          "42–52s",
+          "Field team fixing the step; line running smoothly",
+          "Then we turn it into a practical plan: quick wins first, upgrades where they pay back."
+        ],
+        [
+          "52–60s",
+          "Steel plant at dusk, FEMNCO logo",
+          "FEMNCO. Find the capacity you already own."
+        ]
+      ],
+      "caption": "Every running steel plant has one step that sets the pace for the whole line. Find it, and you find capacity you already own.\n\nIn 60 seconds: how a FEMNCO Plant Optimisation audit measures where the line waits, finds the real bottleneck, and turns it into a practical plan.\n\nWhat would more output from your existing plant be worth this year?\n#PlantOptimisation #Debottlenecking #SteelPlant #SteelIndustry"
+    },
     {
       "id": "dec-15",
       "date": "2026-12-15",
@@ -113,5 +187,6 @@ window.STUDIO_MONTHS["2026-12"] = {
         "url": "https://gmk.center/en/news/china-cut-steel-exports-by-1-4-y-y-in-january-november/"
       }
     ]
-  }
+  },
+  "plan_pdf": "assets/2026-12/FEMNCO_December_2026_Content_Plan.pdf"
 };

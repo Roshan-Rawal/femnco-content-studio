@@ -9,8 +9,28 @@ def js(var, key, obj, head):
 # ======================= DECEMBER 2026 =======================
 dec = {
  "id": "2026-12", "label": "December 2026", "theme": "Closing the year",
- "note": "Posts 1 to 3 (1, 3 and 10 Dec) are already live; see Performance for how they did. Below are the remaining posts, rewritten for your profile after this month's review: short, number-led openings, one clear point, and a question at the end. Everything now goes out from your profile, and the FEMNCO page reshares it.",
+ "note": "Eight posts and Edition 2 of FEMNCO Insights. Posts 1 to 3 are already live. The rest were rewritten after reviewing November: short, number-led openings, one clear point and a question at the end. Everything now goes out from your profile, and the FEMNCO page reshares it.",
  "posts": [
+  {"id": "dec-01", "date": "2026-12-01", "time": "10:30 am IST", "where": HJ, "pillar": "Industry news", "format": "Image post",
+   "title": "At 92% utilisation, every maintenance hour counts",
+   "images": ["assets/2026-12/posts/dec-01-92pct.png"], "checks": [],
+   "caption": "92%.\n\nThat was the capacity utilisation at JSW Steel's Indian mills in October, with crude steel output up 19% year on year, according to the company's latest filing.\n\nIt is a strong number, and a sign of how hard Indian plants are running. It also raises a question every plant head knows well: when the plant never slows down, when does maintenance happen?\n\nAt high utilisation, the maintenance window is the first thing to shrink. The plants that hold their output across a full year usually do three things well:\n1. Plan maintenance from condition data, not from the calendar or the last breakdown.\n2. Keep critical spares on site, so a failure costs hours, not days.\n3. Choose short, well-prepared stoppages over long reactive ones.\n\nRunning hard is good news only if maintenance keeps pace.\n\nHow does your plant protect its maintenance time when demand is strong?\n\nSource: JSW Steel regulatory filing, via SteelOrbis (11 Nov 2026).\n#SteelIndustry #IndianSteel #MRO #PlantMaintenance #SteelPlant"},
+  {"id": "dec-03", "date": "2026-12-03", "time": "10:30 am IST", "where": HJ, "pillar": "Thought leadership", "format": "Image post",
+   "title": "Build next year's maintenance budget from the failure log",
+   "images": ["assets/2026-12/posts/dec-03-budget.png"], "checks": [],
+   "caption": "Most maintenance budgets are last year's number plus a percentage. There is a better way to build next year's.\n\nStart with this year's breakdown log. It already tells you where the money should go:\n1. Which failures cost the most hours of downtime?\n2. Which spares had to be rushed in, at premium prices and freight?\n3. Which jobs were repeated two or three times in the year?\n4. Which equipment ran past its planned overhaul?\n\nWhen the budget is built around real failure causes, money moves from emergency buying to planned work. Planned work is cheaper, safer and easier to schedule around production.\n\nAs plants close the year and set their 2027 budgets, this one exercise is worth a day of the maintenance team's time.\n\nHow does your plant build its maintenance budget: from history, from targets, or from the failure log?\n#MaintenanceBudget #MRO #SteelPlant #PlantMaintenance #SteelIndustry"},
+  {"id": "dec-10", "date": "2026-12-10", "time": "10:30 am IST", "where": HJ, "pillar": "Service spotlight", "format": "Video (60 s)",
+   "title": "Video: finding hidden capacity in a running plant",
+   "images": ["assets/2026-12/posts/dec-10-hidden-capacity-video.png"], "checks": [],
+   "script": [
+    ["0–8s", "A busy steel melt shop and rolling mill in motion", "Every steel plant has a step that sets the pace for the whole line."],
+    ["8–18s", "Material waiting: billets queued before a furnace, a ladle on hold", "Usually it is not the machine everyone suspects."],
+    ["18–30s", "Engineers recording stops, timing cycles, reviewing data on a tablet", "A FEMNCO optimisation audit measures every stop and every wait, shift by shift."],
+    ["30–42s", "Animated line diagram, one step highlighted in red", "The data shows where the line really waits, and what it costs."],
+    ["42–52s", "Field team fixing the step; line running smoothly", "Then we turn it into a practical plan: quick wins first, upgrades where they pay back."],
+    ["52–60s", "Steel plant at dusk, FEMNCO logo", "FEMNCO. Find the capacity you already own."]],
+   "caption": "Every running steel plant has one step that sets the pace for the whole line. Find it, and you find capacity you already own.\n\nIn 60 seconds: how a FEMNCO Plant Optimisation audit measures where the line waits, finds the real bottleneck, and turns it into a practical plan.\n\nWhat would more output from your existing plant be worth this year?\n#PlantOptimisation #Debottlenecking #SteelPlant #SteelIndustry"},
+
   {"id": "dec-15", "date": "2026-12-15", "time": "10:30 am IST", "where": HJ, "pillar": "Industry news", "format": "Image post",
    "title": "720,000 tonnes a year: design for maintenance from day one",
    "images": ["assets/2026-12/posts/dec-15-oman-eaf.png"], "checks": [],
@@ -47,6 +67,53 @@ dec = {
   "sources": [
    {"label": "Ministry of Steel data, via Swarajya (6 Dec 2026)", "url": "https://swarajyamag.com/economy/indias-steel-consumption-rises-76-per-cent-to-1134-million-tonnes-in-april-november-crude-steel-output-grows-28-per-cent"},
    {"label": "China customs data, via GMK Center (8 Dec 2026)", "url": "https://gmk.center/en/news/china-cut-steel-exports-by-1-4-y-y-in-january-november/"}]
+ }
+}
+
+
+PG = "From the FEMNCO page"
+N = "assets/2026-11/posts/"
+nov = {
+ "id": "2026-11", "label": "November 2026", "theme": "Uptime is the new capacity",
+ "note": "Six posts and the first edition of FEMNCO Insights. All posts went out at 10:30 am IST.",
+ "posts": [
+  {"id": "nov-10", "date": "2026-11-10", "time": "10:30 am IST", "where": HJ, "pillar": "Industry data", "format": "Image post",
+   "title": "India's steel demand is running ahead of output", "images": [N + "nov-10-india-demand.png"], "checks": [],
+   "caption": "India used 7.5% more finished steel this year. Crude steel output grew only 2.6%.\n\nThe latest Ministry of Steel data for April to October 2026 puts finished steel consumption at 99.3 million tonnes, with crude steel output at 99.1 million tonnes. Imports rose 28.9%, and India remained a net importer of finished steel.\n\nNew capacity will close part of that gap, but it takes years to build. The faster tonnes are already installed, in plants that lose output to unplanned stops, slow repairs and bottlenecks nobody has measured.\n\nIn most running plants we work with at FEMNCO, the lost hours come from three places:\n1. Breakdowns that a planned maintenance routine would have caught.\n2. Critical spares that are not on site when they are needed.\n3. One bottleneck, often in a utility or auxiliary system, that limits the whole line.\n\nDemand is not the constraint right now. Uptime is.\n\nWhere does your plant lose the most hours: breakdowns, spares or bottlenecks?\n\nSource: Ministry of Steel provisional data, via SteelOrbis (6 Nov 2026).\n#SteelIndustry #IndianSteel #PlantMaintenance #MRO #SteelPlant"},
+  {"id": "nov-12", "date": "2026-11-12", "time": "10:30 am IST", "where": HJ, "pillar": "Thought leadership", "format": "Image post",
+   "title": "Shutdowns are won before they start", "images": [N + "nov-12-shutdowns.png"], "checks": [],
+   "caption": "Most steel plant shutdowns are won or lost before the first piece of equipment is isolated.\n\nWe often see the same pattern. The shutdown window is fixed, the scope grows in the final weeks, and spares arrive late or not at all. The crew then works long hours to recover time that was lost on paper.\n\nA few practical habits make a real difference:\n\n1. Freeze the scope early, and treat every late addition as a formal decision with a cost in hours.\n2. Confirm critical spares and consumables well ahead of the window, including refractory, drive components and bearings. Check lead times against the actual date, not the quoted one.\n3. Walk the job with the people who will execute it. A site walk-down finds access, crane and permit issues that drawings miss.\n4. Sequence the work around the longest critical path, and keep contingency for the jobs that always open up more than expected.\n5. Use the last shutdown's findings to plan the next one.\n\nA well-planned shutdown is less about working faster and more about arriving with nothing left to chase.\n\nHow does your plant decide what makes it into the shutdown scope, and what waits?\n#SteelIndustry #MRO #ShutdownPlanning #PlantMaintenance #SteelPlant"},
+  {"id": "nov-17", "date": "2026-11-17", "time": "10:30 am IST", "where": PG, "pillar": "Company", "format": "Video (75 s)",
+   "title": "FEMNCO company video", "images": [N + "nov-17-company-video.png"], "checks": [],
+   "script": [
+    ["0–8s", "Molten steel pouring from a ladle, sparks in slow motion", "A steel plant runs around the clock. So should the people behind it."],
+    ["8–20s", "A running plant: furnace, rolling mill, cranes", "For over 18 years, FEMNCO has helped steel plants optimise, upgrade and keep running."],
+    ["20–32s", "Engineers reviewing data and drawings", "We find lost capacity, plan upgrades with precision engineering, and design revamps that fit the plant you already have."],
+    ["32–45s", "Field crews in PPE installing equipment on site", "Our field teams deliver on site, safely and on time, and our support teams keep equipment running long after handover."],
+    ["45–57s", "Spares, shipping containers, map of India, Africa, Asia, Middle East", "Critical spares and skilled manpower, sourced worldwide and delivered when and where the plant needs them."],
+    ["57–75s", "Sunrise over a steel plant, FEMNCO logo", "FEMNCO. One partner, for the life of your plant."]],
+   "caption": "From the first drawing to the last spare part, a steel plant needs partners who understand how it really runs.\n\nFor over 18 years, FEMNCO has worked with steel plants across India, Africa, Asia and the Middle East in five areas:\n\nPlant Optimisation: audits that find lost capacity, energy and yield.\nProject Strategy & Engineering: revamps, upgrades and turnkey projects.\nField Execution: skilled teams on site, delivering safely and on time.\nSupport Services: technical support, repairs and MRO.\nSupply & Deployment: critical spares and skilled manpower, sourced globally.\n\nOne partner, for the life of your plant.\n#SteelIndustry #SteelPlant #Engineering #MRO #PlantOptimisation"},
+  {"id": "nov-19", "date": "2026-11-19", "time": "10:30 am IST", "where": PG, "pillar": "Service spotlight", "format": "Carousel (PDF)",
+   "title": "Five questions before a plant revamp", "images": [N + f"nov-19-revamp-{i}.png" for i in range(1, 8)],
+   "pdf": N + "FEMNCO_Nov_Revamp_Carousel.pdf", "checks": [],
+   "caption": "Before you choose equipment for a revamp, answer five questions about the plant you have.\n\nBrownfield upgrades are the fastest way to add output in a running plant. They are also where most surprises happen, because new equipment has to fit into old foundations, old utilities and a production schedule that cannot stop for long.\n\nA good revamp study answers these five questions before any order is placed. Swipe through.\n\nGetting them right on paper is what lets the work on site happen with minimal downtime.\n\nWhich of the five has caught your plant out before?\n#Brownfield #SteelPlant #ProjectEngineering #PlantUpgrade #SteelIndustry"},
+  {"id": "nov-24", "date": "2026-11-24", "time": "10:30 am IST", "where": HJ, "pillar": "Industry data", "format": "Image post",
+   "title": "India now makes more steel than the US and Japan combined", "images": [N + "nov-24-164mt.png"], "checks": [],
+   "caption": "164.9 million tonnes.\n\nThat is India's estimated crude steel output in 2025, according to worldsteel, up 10.4% on 2024. The United States produced 82 million tonnes and Japan 80.7 million. India now makes more steel than both combined.\n\nIt is a proud milestone for Indian steel. It also means more furnaces, mills, drives and cranes that have to keep running every day.\n\nAs the installed base grows, the challenge shifts from building to keeping plants available: the right spare on site before it is needed, and skilled people who can arrive at short notice.\n\nThat is a big part of what we do at FEMNCO: sourcing critical spares and consumables from trusted manufacturers worldwide, and placing skilled manpower where plants need them, in India and abroad.\n\nWhat is the one spare part your plant can never afford to wait for?\n\nSource: worldsteel data, via ScrapMonster (28 Jan 2026).\n#IndianSteel #SteelIndustry #Spares #SupplyChain #SteelPlant"},
+  {"id": "nov-26", "date": "2026-11-26", "time": "10:30 am IST", "where": HJ, "pillar": "Field execution", "format": "Image post",
+   "title": "A project is finished when the crew can run it", "images": [N + "nov-26-handover.png"], "checks": [],
+   "caption": "A project is not finished when the equipment runs. It is finished when the plant crew can run it.\n\nMany revamps and installations meet their mechanical completion date and still lose value in the months after. Drawings are not updated, the spares list is incomplete, and the operators learnt the new equipment by watching the contractor for two days.\n\nAt FEMNCO, we believe handover should be planned from day one, not in the last week:\n\n1. As-built drawings and settings recorded while the work happens.\n2. A starter kit of critical spares on site before commissioning.\n3. Joint trial runs, where the plant team operates and the project team supports.\n4. A clear contact for the first weeks of operation.\n\nThe best measure of a project is how the plant performs three months later.\n\nWhat does a good handover look like at your plant?\n#Commissioning #FieldExecution #SteelPlant #ProjectManagement #SteelIndustry"}
+ ],
+ "newsletter": {
+  "name": "FEMNCO Insights", "edition": "Edition 1", "date": "2026-11-25", "time": "11:00 am IST",
+  "title": "Introducing FEMNCO Insights",
+  "cover": "assets/2026-11/newsletter/femnco-insights-nov-2026-cover.png",
+  "coverWeb": "assets/2026-11/newsletter/femnco-insights-nov-2026-cover-web.jpg",
+  "extra": [{"label": "Download image 1 (services)", "url": "assets/2026-11/newsletter/femnco-insights-nov-image1-services.png"},
+            {"label": "Download image 2 (uptime)", "url": "assets/2026-11/newsletter/femnco-insights-nov-image2-uptime.png"}],
+  "where": "Published from the FEMNCO page as the LinkedIn newsletter, sent by email, and posted as this month's blog on femnco.com, all on the same day.",
+  "body": "Welcome to the first edition of FEMNCO Insights, a monthly newsletter for the people who build, run and maintain steel plants.\n\nWhy we are starting this\nFor more than 18 years, FEMNCO has worked inside steel plants across India, Africa, Asia and the Middle East. Over that time, our teams have learnt a great deal on the shop floor: what keeps a plant running, what causes the costly stops, and what makes an upgrade succeed or struggle. FEMNCO Insights is where we will share that experience, in a practical form that plant teams can use.\n\nWho we are\nFEMNCO Engineering is an Ahmedabad-based partner for steel plants, working across five areas:\n- Plant Optimisation: data-driven audits that find lost capacity, energy and yield.\n- Project Strategy & Engineering: revamps, upgrades and turnkey projects, planned with precision.\n- Field Execution: skilled teams on site, delivering safely and on time.\n- Support Services: technical support, repairs, audits and MRO.\n- Supply & Deployment: critical spares and skilled manpower, sourced from trusted manufacturers worldwide.\n\nWhat you will get each month\n- One practical article on uptime, maintenance, shutdowns, upgrades or spares.\n- A short look at what the latest industry numbers mean for running plants.\n- Lessons and highlights from the field.\n\nA first thought: uptime is the new capacity\nIndia's steel demand is growing faster than its output. The latest Ministry of Steel data shows finished steel consumption up 7.5% in April to October 2026, while crude steel output grew 2.6%. New capacity will come, but it takes years. In the meantime, the quickest extra tonnes are already installed, in plants that can reduce unplanned stops, keep critical spares on hand and remove the bottlenecks that hold back the whole line. That is the thread we will follow in the coming editions.\n\nStay in touch\nSubscribe to FEMNCO Insights to receive each edition, and tell us which topics you would like us to cover. If you would like to talk about your plant, write to us at info@femnco.com.",
+  "email": {"subject": "Introducing FEMNCO Insights", "preview": "Practical insights for steel plant teams, every month."}
  }
 }
 
@@ -178,9 +245,12 @@ reports = [{
  "next": "December report: on 31 December, with follower growth from this baseline, the best and weakest posts, and what changes in February."
 }]
 
+for m in (nov, dec, jan): m['plan_pdf'] = f"assets/{m['id']}/FEMNCO_{m['label'].replace(' ', '_')}_Content_Plan.pdf"
+(ROOT / 'data/months/2026-11.js').write_text(js('window.STUDIO_MONTHS', '2026-11', nov, '// November 2026: posts and FEMNCO Insights Edition 1.'))
 (ROOT / 'data/months/2026-12.js').write_text(js('window.STUDIO_MONTHS', '2026-12', dec, '// December 2026: remaining posts and FEMNCO Insights Edition 2.'))
 (ROOT / 'data/months/2027-01.js').write_text(js('window.STUDIO_MONTHS', '2027-01', jan, '// January 2027: posts and FEMNCO Insights Edition 3.'))
-(ROOT / 'data/manifest.js').write_text('// List of months shown in the studio, oldest first. Add each new month here.\nwindow.STUDIO_MANIFEST = ["2026-12", "2027-01"];\n')
+(ROOT / 'data/manifest.js').write_text('// List of months shown in the studio, oldest first. Add each new month here.\nwindow.STUDIO_MANIFEST = ["2026-11", "2026-12", "2027-01"];\n')
 (ROOT / 'data/weekly-ideas.js').write_text('// Weekly ideas. A new week is added at the TOP of this list every Friday.\nwindow.WEEKLY_IDEAS = ' + json.dumps(ideas, ensure_ascii=False, indent=2) + ';\n')
-(ROOT / 'data/reports.js').write_text('// Monthly performance reports, newest first. A new report is added at the end of each month.\nwindow.STUDIO_REPORTS = ' + json.dumps(reports, ensure_ascii=False, indent=2) + ';\n')
+json.dump({'nov': nov, 'dec': dec, 'jan': jan}, open(ROOT / 'build/months.json', 'w'), ensure_ascii=False)
+if False: (ROOT / 'data/reports.js').write_text('// Monthly performance reports, newest first. A new report is added at the end of each month.\nwindow.STUDIO_REPORTS = ' + json.dumps(reports, ensure_ascii=False, indent=2) + ';\n')
 print('ok')

@@ -191,5 +191,6 @@ window.STUDIO_MONTHS["2027-01"] = {
         "url": "https://swarajyamag.com/economy/indias-steel-consumption-rises-76-per-cent-to-1134-million-tonnes-in-april-november-crude-steel-output-grows-28-per-cent"
       }
     ]
-  }
+  },
+  "plan_pdf": "assets/2027-01/FEMNCO_January_2027_Content_Plan.pdf"
 };
