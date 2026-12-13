@@ -9,3 +9,6 @@ Static site for GitHub Pages. Prepared by Exposit Immersive Solutions.
 - `assets/YYYY-MM/` — that month's images, carousel PDFs and newsletter cover
 - `config.js` — WhatsApp number and optional photo folder for "Share with Roshan"
 - `build/` — scripts that render the images and write the data files
+
+## Photo-style data posts
+Data and news posts use a photo background generated with Gemini (`build/gemini_bg.py`) and the FEMNCO overlay in `build/photo_post.py` (headline with red highlight, three stat cards, source line). The API key is read from `~/.config/femnco/gemini_key` or `GEMINI_API_KEY` and is never committed.
