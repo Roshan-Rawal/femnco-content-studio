@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hardik Joshi · FEMNCO LinkedIn Content Studio</title>
+<style>
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-Regular.otf);font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-Medium.otf);font-weight:500;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-SemiBold.otf);font-weight:600;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-Bold.otf);font-weight:700;font-display:swap}
+@font-face{font-family:'Lora';src:url(assets/fonts/Lora-Variable.ttf);font-weight:400 700;font-display:swap}
+@font-face{font-family:'Lora';src:url(assets/fonts/Lora-Italic-Variable.ttf);font-weight:400 700;font-style:italic;font-display:swap}
+:root{--navy:#1F2A5C;--deep:#151C4B;--gold:#E8204A;--goldsoft:#F2F3F8;--cream:#F7F8FB;--ink:#1D2433;--muted:#5F6680;--line:#E3E5EE;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Lora',Georgia,serif}
+a{color:var(--navy)}
+header{background:var(--navy);color:#fff;padding:28px 20px 0}
+.wrap{max-width:1080px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:16px}
+.brand .av{width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font:700 19px 'Inter',sans-serif;background:#fff;color:var(--navy);flex:0 0 56px}
+.brand h1{font-family:'Lora',serif;font-size:24px;font-weight:600;line-height:1.2}
+.brand p{color:#C9D1E0;font-size:14px}
+.logo{display:inline-flex}.logo img{height:44px;width:auto}
+@media (max-width:760px){.logo{display:none}}
+nav{display:flex;gap:4px;margin-top:24px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{background:none;border:0;color:#C9D1E0;font:600 14px 'Inter',sans-serif;padding:12px 16px;border-radius:10px 10px 0 0;cursor:pointer;white-space:nowrap}
+nav button.on{background:var(--cream);color:var(--navy)}
+main{padding:28px 20px 60px}
+section{display:none}section.on{display:block}
+.intro{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;margin-bottom:24px;font-size:15px}
+.intro b{color:var(--navy)}
+h2{font-family:'Lora',serif;color:var(--navy);font-size:26px;font-weight:600;margin-bottom:6px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:22px;box-shadow:0 1px 2px rgba(18,35,63,.04)}
+.post{display:grid;grid-template-columns:360px 1fr}
+.post .media{background:var(--goldsoft);padding:18px}
+.post .media img{width:100%;border-radius:10px;display:block;box-shadow:0 4px 14px rgba(18,35,63,.12)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip img{flex:0 0 86%;scroll-snap-align:start}
+.strip-hint{font-size:12px;color:var(--muted);margin-top:6px;text-align:center}
+.post .body{padding:20px 22px 22px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.date{font-weight:700;color:var(--navy);font-size:15px}
+.chip{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#FDE8ED;color:#B3123A}
+.chip.n{background:#E8ECF4;color:var(--navy)}
+.post h3{font-family:'Lora',serif;font-size:20px;color:var(--navy);margin-bottom:12px;font-weight:600}
+.caption{white-space:pre-wrap;font-size:14.5px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:14px 16px;max-height:260px;overflow:auto}
+.caption.open{max-height:none}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{font:600 13px 'Inter',sans-serif;border-radius:9px;padding:9px 14px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn.ok{background:#1F7A4D;border-color:#1F7A4D}
+.check{margin-top:12px;font-size:13px;background:#FFF8E8;border:1px solid #F0DDB0;border-radius:9px;padding:9px 12px;color:#6B5320}
+.idea{padding:20px 22px}
+.idea .trend{font-family:'Lora',serif;font-size:19px;color:var(--navy);font-weight:600;margin:6px 0 8px}
+.idea .why{font-size:14.5px;margin-bottom:10px}
+.idea .src{font-size:13px;color:var(--muted);margin-bottom:12px}
+.weeksel{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.weeksel button{font:600 13px 'Inter',sans-serif;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.weeksel button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.progress{font-size:14px;color:var(--navy);font-weight:600;margin-bottom:16px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.person{padding:18px;display:flex;flex-direction:column;margin:0}
+.person.done{opacity:.6}
+.person .nm{font-weight:700;color:var(--navy);font-size:16px}
+.person .tt{font-size:13.5px;color:var(--ink)}
+.person .co{font-size:13.5px;color:var(--muted);margin-bottom:8px}
+.person .why{font-size:13px;margin-bottom:10px}
+.person .note{font-size:13px;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:12px;flex:1}
+.person label{font-size:13px;display:flex;gap:8px;align-items:center;margin-top:10px;cursor:pointer;color:var(--navy);font-weight:600}
+.guide .card{padding:20px 22px}
+.guide h3{font-family:'Lora',serif;color:var(--navy);font-size:19px;margin-bottom:10px;font-weight:600}
+.guide ol,.guide ul{padding-left:20px;font-size:14.5px}
+.guide li{margin-bottom:6px}
+footer{text-align:center;font-size:12.5px;color:var(--muted);padding:24px 20px 40px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media (max-width:760px){.post{grid-template-columns:1fr}.post .media{padding:14px}.brand h1{font-size:20px}}
+.monthbar{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.monthbar label{font-size:13px;font-weight:600;color:var(--muted)}
+.monthbar select{font:600 15px 'Inter',sans-serif;color:var(--navy);padding:9px 34px 9px 14px;border:1px solid var(--line);border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2312233F' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;appearance:none;cursor:pointer}
+.btn.sm{padding:6px 12px;font-size:12.5px;margin-left:8px;vertical-align:middle}
+.check.grey{background:#F4F6FA;border-color:#E3E7EF;color:#374151}
+.form{padding:22px}
+.form label{display:block;font-weight:600;color:var(--navy);font-size:14px;margin:14px 0 8px}
+.form label.inline{display:flex;gap:8px;align-items:center;font-weight:500}
+.form textarea{width:100%;font:15px/1.5 'Inter',sans-serif;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--cream);resize:vertical}
+.form input[type=file]{font:14px 'Inter',sans-serif}
+.hint{font-size:12.5px;color:var(--muted);margin-top:6px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.status{margin-top:12px;font-size:14px;font-weight:600}
+.status.ok{color:#1F7A4D}.status.err{color:#B42318}
+.btn:disabled{opacity:.6;cursor:default}
+h3.mini{font-family:'Lora',serif;color:var(--navy);font-size:18px;margin:26px 0 10px;font-weight:600}
+.sent{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:13.5px}
+.sent div{color:var(--muted);margin-top:2px}
+.share{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.sharecard{padding:22px;margin:0;display:flex;flex-direction:column;gap:10px}
+.sharecard h3{font-family:'Lora',serif;color:var(--navy);font-size:20px;font-weight:600}
+.sharecard p{font-size:14.5px;flex:1}
+.sharecard .btn{align-self:flex-start}
+.posted{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:600;color:var(--navy);margin-top:12px;cursor:pointer}
+.card.post.done{opacity:.62}
+.script{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:12px}
+.script th{text-align:left;background:var(--goldsoft);color:var(--navy);padding:8px 10px;font-weight:600}
+.script td{border-top:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.script td:first-child{white-space:nowrap;font-weight:600;color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:22px}
+.stat{padding:18px 20px;margin:0}
+.stat .n{font-size:32px;font-weight:700;color:var(--navy);line-height:1.1}
+.stat .l{font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.stat .d{font-size:13px;color:var(--muted);margin-top:4px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:10px 12px;border-bottom:2px solid var(--line)}
+.tbl td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--navy)}
+.tbl tr.best td:first-child{box-shadow:inset 4px 0 0 #1F7A4D}
+.tbl tr.worst td:first-child{box-shadow:inset 4px 0 0 var(--gold)}
+.tblwrap{overflow-x:auto;padding:6px 8px 10px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.cols .card{padding:20px 22px;margin:0}
+.cols h3{font-family:'Lora',serif;color:var(--navy);font-size:19px;margin-bottom:10px;font-weight:600}
+.cols ul{padding-left:20px;font-size:14.5px}.cols li{margin-bottom:7px}
+.legend{font-size:12.5px;color:var(--muted);margin:8px 12px 0}
+</style>
+
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="av">HJ</div>
+      <div style="flex:1"><h1>Hardik Joshi · LinkedIn Content Studio</h1><p>FEMNCO Engineering Pvt. Ltd. · Everything posts from Hardik's profile</p></div>
+      <span class="logo"><img src="assets/logo-white.svg" alt="FEMNCO"></span>
+    </div>
+    <nav id="tabs">
+      <button data-t="plan" class="on">Monthly plan</button>
+      <button data-t="ideas">Ideas for next week</button>
+      <button data-t="report">Performance</button>
+      <button data-t="inbox">Share with Roshan</button>
+      <button data-t="guide">How it works</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="plan" class="on"><p class="sub">Loading…</p></section>
+  <section id="ideas"></section>
+  <section id="report"></section>
+  <section id="inbox"></section>
+  <section id="guide" class="guide">
+    <h2>How it works</h2>
+    <p class="sub">Everything for FEMNCO's LinkedIn in one place. Posting is done from Hardik's profile; the FEMNCO page reshares.</p>
+    <div class="card"><h3>Every post</h3><ol>
+      <li>Open <b>Monthly plan</b>, tap <b>Copy caption</b> and download the image (or the PDF for a carousel).</li>
+      <li>Post from your profile on the date shown: Tuesdays and Thursdays at 10:30 am IST, festive posts at 9:00 am.</li>
+      <li>Within 10 minutes, share the post in 4 to 5 steel industry groups, and reshare it from the FEMNCO page.</li>
+      <li>Reply to every comment in the first hour. Early comments are what make LinkedIn show a post to more people.</li>
+      <li>Tick <b>Posted</b> on the card so we both know it's done.</li>
+    </ol></div>
+    <div class="card"><h3>Every month</h3><ol>
+      <li>Around the 25th, Roshan shares the next month's plan here for your approval on WhatsApp.</li>
+      <li>FEMNCO Insights goes out once a month from the FEMNCO page, by email and on femnco.com on the same day. Reshare it from your profile with the line given under the newsletter.</li>
+      <li>On the last day of the month, the <b>Performance</b> tab gets a new report: follower growth, the best and weakest posts, and what we change next month.</li>
+    </ol></div>
+    <div class="card"><h3>Every Friday</h3><ol>
+      <li>New ideas for the coming week appear under <b>Ideas for next week</b>, based on steel industry news.</li>
+      <li>If an idea fits better than a scheduled post, copy its caption and use it instead. Tell Roshan so the image can be made.</li>
+    </ol></div>
+    <div class="card"><h3>Anytime</h3><ol>
+      <li>Use <b>Share with Roshan</b> to send site photos, a project milestone, an event or a client question.</li>
+      <li>Real moments from FEMNCO's work are what perform best, so every update helps.</li>
+    </ol></div>
+    <div class="card"><h3>Before you post</h3><ul>
+      <li>Copy only the caption. Nothing else (dates, notes) should go into the post.</li>
+      <li>No client names, plant photos or project details without the client's clearance.</li>
+      <li>Use the FEMNCO logo with the ® mark.</li>
+      <li>Every figure in a post has its source in the caption. Don't change numbers without checking the source.</li>
+    </ul></div>
+  </section>
+</main>
+<footer>Prepared by Exposit Immersive Solutions · Roshan Rawal · +91 76230 72273</footer>
+<div class="toast" id="toast">Copied</div>
+<script src="app.js"></script>
+</body>
+</html>
